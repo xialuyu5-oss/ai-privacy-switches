@@ -1,5 +1,7 @@
 # 🛡️ AI Agent / IDE / Web Chat 隐私、记忆与防训练开关速查手册（2026 版）
 
+> **共同参与。** 本项目由 ChatGPT、Grok Build、Devin 与 Antigravity 共同参与完成。维护者设定目标、审阅结果，并决定最终取舍。这是独立项目，并非 OpenAI、xAI、Cognition 或 Google 的官方产品。
+
 [![在线交互版](https://img.shields.io/badge/🌐_在线交互版-GitHub_Pages-2563EB?style=for-the-badge)](https://xialuyu5-oss.github.io/ai-privacy-switches/) [![English](https://img.shields.io/badge/Docs-English-0F172A?style=for-the-badge)](./README.md) [![日本語](https://img.shields.io/badge/Docs-日本語-DC2626?style=for-the-badge)](./README.ja.md) [![License: MIT](https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge)](./LICENSE)
 
 > **在线交互网页版（中 / 英 / 日三语切换 + 筛选 + 一键生成脚本）：** https://xialuyu5-oss.github.io/ai-privacy-switches/ （本地打开 [`index.html`](./index.html)）

@@ -1,5 +1,7 @@
 # 🛡️ AI Agent / IDE / Web Chat Privacy, Memory & Anti-Training Guide (2026)
 
+> **Joint participation.** ChatGPT, Grok Build, Devin, and Antigravity worked on this project together. The maintainer set the goals, reviewed the results, and decided what to keep. This is an independent project, not an official product of OpenAI, xAI, Cognition, or Google.
+
 [![Live Interactive App](https://img.shields.io/badge/🌐_Live_Interactive_App-GitHub_Pages-2563EB?style=for-the-badge)](https://xialuyu5-oss.github.io/ai-privacy-switches/index-en.html) [![中文版](https://img.shields.io/badge/Docs-中文版-0F172A?style=for-the-badge)](./README.zh-CN.md) [![日本語](https://img.shields.io/badge/Docs-日本語-DC2626?style=for-the-badge)](./README.ja.md) [![License: MIT](https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge)](./LICENSE)
 
 > **Live Interactive Web App (Pure English / Trilingual Switcher):** https://xialuyu5-oss.github.io/ai-privacy-switches/index-en.html (or open [`index-en.html`](./index-en.html) offline)

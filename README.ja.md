@@ -1,5 +1,7 @@
 # 🛡️ 主要 AI Agent / IDE / Web Chat プライバシー・記憶・学習拒否スイッチ完全ガイド（2026 年版）
 
+> **共同参加。** このプロジェクトは ChatGPT、Grok Build、Devin、Antigravity が共同で参加して作られています。メンテナーが目標を定め、結果を確認し、採用を決めています。OpenAI、xAI、Cognition、Google の公式製品ではありません。
+
 [![インタラクティブ版](https://img.shields.io/badge/🌐_オンライン版-GitHub_Pages-2563EB?style=for-the-badge)](https://xialuyu5-oss.github.io/ai-privacy-switches/index-ja.html) [![English](https://img.shields.io/badge/Docs-English-0F172A?style=for-the-badge)](./README.md) [![中文版](https://img.shields.io/badge/Docs-中文版-475569?style=for-the-badge)](./README.zh-CN.md) [![License: MIT](https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge)](./LICENSE)
 
 > **オンライン・インタラクティブ版（日本語直通・検索・環境変数スクリプト自動生成）：** https://xialuyu5-oss.github.io/ai-privacy-switches/index-ja.html （ローカルは [`index-ja.html`](./index-ja.html) を直接開く）
