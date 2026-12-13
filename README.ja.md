@@ -1,8 +1,16 @@
-# 🛡️ 主要 AI Agent / IDE / Web Chat プライバシー・記憶・学習拒否スイッチ完全ガイド（2026 年版）
+# AI プライバシー設定
 
-> **共同参加。** このプロジェクトは ChatGPT、Grok Build、Devin、Antigravity が共同で参加して作られています。メンテナーが目標を定め、結果を確認し、採用を決めています。OpenAI、xAI、Cognition、Google の公式製品ではありません。
+[English](README.md) · [简体中文](README.zh-CN.md) · **日本語** · **[作品集](https://crazysop.github.io/projects/ai-privacy-switches/?lang=ja)**
 
-[![インタラクティブ版](https://img.shields.io/badge/🌐_オンライン版-GitHub_Pages-2563EB?style=for-the-badge)](https://xialuyu5-oss.github.io/ai-privacy-switches/index-ja.html) [![English](https://img.shields.io/badge/Docs-English-0F172A?style=for-the-badge)](./README.md) [![中文版](https://img.shields.io/badge/Docs-中文版-475569?style=for-the-badge)](./README.zh-CN.md) [![License: MIT](https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge)](./LICENSE)
+<a href="https://crazysop.github.io/projects/ai-privacy-switches/?lang=ja"><img align="right" src=".github/rootseeker.png" width="80" alt="AI プライバシー設定"></a>
+
+`オンライン` · HTML · Excel · PowerPoint
+
+**68 種類の AI ツールについて、学習への同意、メモリ、利用状況の送信を 23 点の画面例とともに確認できます。**
+
+2026 年 11 月 25 日時点の資料です。既定値は製品やプランによって変わるため、現在の設定も確認してください。
+
+[サイトを開く](https://xialuyu5-oss.github.io/ai-privacy-switches/index-ja.html) · [Office 資料](exports) · [MIT](LICENSE)
 
 > **オンライン・インタラクティブ版（日本語直通・検索・環境変数スクリプト自動生成）：** https://xialuyu5-oss.github.io/ai-privacy-switches/index-ja.html （ローカルは [`index-ja.html`](./index-ja.html) を直接開く）
 > **日本語版 Office ダウンロード（実画面スクリーンショット 23 枚収録）：** [📊 日本語 Excel 早見表 (.xlsx)](./exports/AI_Agent_プライバシー・学習拒否スイッチ完全ガイド_2026_JA.xlsx) ｜ [📽️ 日本語 PPT スライド（35 枚）](./exports/AI_Agent_プライバシー・学習拒否スイッチ完全ガイド_2026_JA.pptx)
@@ -725,3 +733,11 @@ export AIDER_ANALYTICS_DISABLE=true GOOSE_TELEMETRY_OFF=1 GOOSE_TELEMETRY_ENABLE
 ## 🤝 実画面スクリーンショット提供のお願い（PR 歓迎）
 
 本プロジェクトは**フェイク画面ゼロ**を徹底しています。ログイン必須画面のマスク済み実画面 PNG は [CONTRIBUTING.md](./CONTRIBUTING.md) を参考に PR をお寄せください。
+
+---
+
+> **共同参加。** このプロジェクトは ChatGPT、Grok Build、Devin、Antigravity が共同で参加して作られています。メンテナーが目標を定め、結果を確認し、採用を決めています。OpenAI、xAI、Cognition、Google の公式製品ではありません。
+
+---
+
+[← RootSeeker · すべての作品](https://github.com/xialuyu5-oss/xialuyu5-oss/blob/main/README.ja.md)

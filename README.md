@@ -1,8 +1,16 @@
-# 🛡️ AI Agent / IDE / Web Chat Privacy, Memory & Anti-Training Guide (2026)
+# AI Privacy Switches
 
-> **Joint participation.** ChatGPT, Grok Build, Devin, and Antigravity worked on this project together. The maintainer set the goals, reviewed the results, and decided what to keep. This is an independent project, not an official product of OpenAI, xAI, Cognition, or Google.
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **[Gallery](https://crazysop.github.io/projects/ai-privacy-switches/)**
 
-[![Live Interactive App](https://img.shields.io/badge/🌐_Live_Interactive_App-GitHub_Pages-2563EB?style=for-the-badge)](https://xialuyu5-oss.github.io/ai-privacy-switches/index-en.html) [![中文版](https://img.shields.io/badge/Docs-中文版-0F172A?style=for-the-badge)](./README.zh-CN.md) [![日本語](https://img.shields.io/badge/Docs-日本語-DC2626?style=for-the-badge)](./README.ja.md) [![License: MIT](https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge)](./LICENSE)
+<a href="https://crazysop.github.io/projects/ai-privacy-switches/"><img align="right" src=".github/rootseeker.png" width="80" alt="AI Privacy Switches"></a>
+
+`Online` · HTML · Excel · PowerPoint
+
+**Compare training consent, saved memories and telemetry across 68 AI tools, with 23 settings screenshots.**
+
+Snapshot: 25 November 2026. Check the current product settings and your plan before relying on a default.
+
+[Visit site](https://xialuyu5-oss.github.io/ai-privacy-switches/index-en.html) · [Office files](exports) · [MIT](LICENSE)
 
 > **Live Interactive Web App (Pure English / Trilingual Switcher):** https://xialuyu5-oss.github.io/ai-privacy-switches/index-en.html (or open [`index-en.html`](./index-en.html) offline)
 > **Pure English Office Downloads (all 23 verified real screenshots):** [📊 English Excel Guide (.xlsx)](./exports/AI_Agent_Privacy_AntiTraining_Switches_2026_EN.xlsx) ｜ [📽️ English Presentation Deck (.pptx, 35 slides)](./exports/AI_Agent_Privacy_AntiTraining_Switches_2026_EN.pptx)
@@ -725,3 +733,11 @@ export AIDER_ANALYTICS_DISABLE=true GOOSE_TELEMETRY_OFF=1 GOOSE_TELEMETRY_ENABLE
 ## 🤝 Contributing Real Screenshots (PRs Welcome)
 
 We strictly use **zero fake UI mockups**. Redacted real screenshots for login-walled tools are welcome via PR — see [CONTRIBUTING.md](./CONTRIBUTING.md).
+
+---
+
+> **Joint participation.** ChatGPT, Grok Build, Devin, and Antigravity worked on this project together. The maintainer set the goals, reviewed the results, and decided what to keep. This is an independent project, not an official product of OpenAI, xAI, Cognition, or Google.
+
+---
+
+[← RootSeeker · All projects](https://github.com/xialuyu5-oss/xialuyu5-oss/blob/main/README.md)

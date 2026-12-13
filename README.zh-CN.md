@@ -1,8 +1,16 @@
-# 🛡️ AI Agent / IDE / Web Chat 隐私、记忆与防训练开关速查手册（2026 版）
+# AI 隐私开关
 
-> **共同参与。** 本项目由 ChatGPT、Grok Build、Devin 与 Antigravity 共同参与完成。维护者设定目标、审阅结果，并决定最终取舍。这是独立项目，并非 OpenAI、xAI、Cognition 或 Google 的官方产品。
+[English](README.md) · **简体中文** · [日本語](README.ja.md) · **[作品集](https://crazysop.github.io/projects/ai-privacy-switches/?lang=zh-CN)**
 
-[![在线交互版](https://img.shields.io/badge/🌐_在线交互版-GitHub_Pages-2563EB?style=for-the-badge)](https://xialuyu5-oss.github.io/ai-privacy-switches/) [![English](https://img.shields.io/badge/Docs-English-0F172A?style=for-the-badge)](./README.md) [![日本語](https://img.shields.io/badge/Docs-日本語-DC2626?style=for-the-badge)](./README.ja.md) [![License: MIT](https://img.shields.io/badge/License-MIT-16A34A?style=for-the-badge)](./LICENSE)
+<a href="https://crazysop.github.io/projects/ai-privacy-switches/?lang=zh-CN"><img align="right" src=".github/rootseeker.png" width="80" alt="AI 隐私开关"></a>
+
+`在线体验` · HTML · Excel · PowerPoint
+
+**对照 23 张设置截图，分别检查 68 款 AI 工具的训练授权、记忆与遥测选项。**
+
+资料核对日期为 2026 年 11 月 25 日。默认值可能随版本、套餐变化，请以当前设置为准。
+
+[在线体验](https://xialuyu5-oss.github.io/ai-privacy-switches/) · [办公文档](exports) · [MIT](LICENSE)
 
 > **在线交互网页版（中 / 英 / 日三语切换 + 筛选 + 一键生成脚本）：** https://xialuyu5-oss.github.io/ai-privacy-switches/ （本地打开 [`index.html`](./index.html)）
 > **极简办公下载版（含全部 23 张产品真实截图）：** [📊 中文 Excel 手册](./exports/AI_Agent_隐私记忆与防训练开关全手册_2026.xlsx) ｜ [📽️ 中文 PPT（35 页）](./exports/AI_Agent_隐私记忆与防训练开关全手册_2026.pptx) ｜ [English Excel/PPT](./README.md) ｜ [日本語 Excel/PPT](./README.ja.md)
@@ -725,3 +733,11 @@ export AIDER_ANALYTICS_DISABLE=true GOOSE_TELEMETRY_OFF=1 GOOSE_TELEMETRY_ENABLE
 ## 🤝 欢迎提交脱敏真实截图（PRs Welcome）
 
 本项目坚持 **零假图原则**。登录墙内暂缺公开实拍图的产品欢迎按 [CONTRIBUTING.md](./CONTRIBUTING.md) 提交脱敏 PNG 实拍图！
+
+---
+
+> **共同参与。** 本项目由 ChatGPT、Grok Build、Devin 与 Antigravity 共同参与完成。维护者设定目标、审阅结果，并决定最终取舍。这是独立项目，并非 OpenAI、xAI、Cognition 或 Google 的官方产品。
+
+---
+
+[← RootSeeker · 全部作品](https://github.com/xialuyu5-oss/xialuyu5-oss/blob/main/README.zh-CN.md)
